@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger</title>
+<meta name="description" content="Hearth & Ledger — a household budget book: dashboard, planner, ledger, goals and bills for November 2026.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="3" y1="12" x2="29" y2="12" stroke="currentColor" stroke-width="2"/><line x1="9" y1="18" x2="23" y2="18" stroke="currentColor" stroke-width="2"/><line x1="9" y1="23" x2="19" y2="23" stroke="currentColor" stroke-width="2"/></svg>
+    <span>Hearth <span class="amp">&amp;</span> Ledger</span>
+  </a>
+  <nav class="top-nav" aria-label="Main">
+    <a href="#/" data-nav>Dashboard</a>
+    <a href="#/budget" data-nav>Planner</a>
+    <a href="#/transactions" data-nav>Transactions</a>
+    <a href="#/goals" data-nav>Goals</a>
+    <a href="#/bills" data-nav>Bills</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="site-foot">
+  <p>The household book for November 2026. Figures are summed from the ledger itself, so every page agrees with every other. Your edits live in this browser's local storage — nothing leaves the device, and nothing here talks to a network.</p>
+</footer>
+<nav class="bottom-nav" aria-label="Main">
+  <a href="#/" data-nav><span class="bn-ico">▦</span>Home</a>
+  <a href="#/budget" data-nav><span class="bn-ico">◧</span>Plan</a>
+  <a href="#/transactions" data-nav><span class="bn-ico">☰</span>Ledger</a>
+  <a href="#/goals" data-nav><span class="bn-ico">◎</span>Goals</a>
+  <a href="#/bills" data-nav><span class="bn-ico">▤</span>Bills</a>
+</nav>
+</body>
+</html>
